@@ -1521,35 +1521,6 @@ content_margin_top = 0.0
 content_margin_right = 0.0
 content_margin_bottom = 0.0
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_54vvk"]
-content_margin_left = 0.0
-content_margin_top = 0.0
-content_margin_right = 0.0
-content_margin_bottom = 0.0
-bg_color = Color(0.1, 0.1, 0.1, 0.6)
-draw_center = false
-border_width_left = 4
-border_width_top = 4
-border_width_right = 4
-border_width_bottom = 4
-corner_radius_top_left = 10000
-corner_radius_top_right = 10000
-corner_radius_bottom_right = 10000
-corner_radius_bottom_left = 10000
-corner_detail = 20
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2dh3p"]
-content_margin_left = 0.0
-content_margin_top = 0.0
-content_margin_right = 0.0
-content_margin_bottom = 0.0
-bg_color = Color(0.1, 0.1, 0.1, 0.6)
-corner_radius_top_left = 10000
-corner_radius_top_right = 10000
-corner_radius_bottom_right = 10000
-corner_radius_bottom_left = 10000
-corner_detail = 20
-
 [sub_resource type="DPITexture" id="DPITexture_uuusa"]
 _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><path fill=\"#fff\" d=\"m1 3 2-2 5 5 5-5 2 2-5 5 5 5-2 2-5-5-5 5-2-2 5-5z\"/></svg>
 "
@@ -2160,10 +2131,6 @@ VSlider/styles/slider = SubResource("StyleBoxFlat_uuusa")
 VSplitContainer/icons/grabber = SubResource("DPITexture_l56lp")
 VSplitContainer/icons/touch_dragger = SubResource("DPITexture_jsamo")
 VSplitContainer/styles/split_bar_background = SubResource("StyleBoxEmpty_lkok3")
-VirtualJoystick/styles/normal_joystick = SubResource("StyleBoxFlat_54vvk")
-VirtualJoystick/styles/normal_tip = SubResource("StyleBoxFlat_2dh3p")
-VirtualJoystick/styles/pressed_joystick = SubResource("StyleBoxFlat_54vvk")
-VirtualJoystick/styles/pressed_tip = SubResource("StyleBoxFlat_2dh3p")
 Window/colors/title_color = Color(0.875, 0.875, 0.875, 1)
 Window/colors/title_outline_modulate = Color(0, 0, 0, 1)
 Window/icons/close = SubResource("DPITexture_ddsil")
