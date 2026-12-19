@@ -336,18 +336,6 @@ bg_color = Color(1, 1, 1, 1)
 corner_detail = 2
 anti_aliasing = false
 
-[sub_resource type="DPITexture" id="DPITexture_pfkgx"]
-_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><path fill-opacity=\".4\" d=\"M16 16 9.883 6.06a5 5 0 1 0-3.826 3.82z\"/><path fill=\"#8eef97\" d=\"M16 16 8.832 6.144A4 4 0 1 0 6.14 8.83z\"/></svg>
-"
-
-[sub_resource type="DPITexture" id="DPITexture_2eaw4"]
-_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><path fill=\"#fff\" fill-opacity=\".706\" d=\"m6 0v6h-6v4h6v6h4v-6h6v-4h-6v-6zm1 7h2v2h-2z\"/><path fill=\"#ff5f5f\" d=\"m7 1v5h2v-5zm-6 6v2h5v-2zm9 0v2h5v-2zm-3 3v5h2v-5z\"/></svg>
-"
-
-[sub_resource type="DPITexture" id="DPITexture_s3ptj"]
-_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"10\" height=\"10\"><circle cx=\"5\" cy=\"5\" r=\"5\" fill-opacity=\".294\"/><circle cx=\"5\" cy=\"5\" r=\"3.5\" fill=\"#ff5f5f\" stroke=\"#fff\"/></svg>
-"
-
 [sub_resource type="DPITexture" id="DPITexture_edsq4"]
 _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 2048 2048\"><path fill=\"#000\" d=\"M2048 1088H250l787 787-90 90L6 1024 947 83l90 90-787 787h1798v128z\"/></svg>
 "
@@ -1674,9 +1662,6 @@ ColorPresetButton/icons/overbright_indicator = SubResource("DPITexture_4fnw5")
 ColorPresetButton/icons/preset_bg = SubResource("DPITexture_80hm0")
 ColorPresetButton/styles/preset_fg = SubResource("StyleBoxFlat_metro_color_preset_fg")
 ColorPresetButton/styles/preset_focus = SubResource("StyleBoxFlat_metro_focus")
-Debug/icons/anchor = SubResource("DPITexture_pfkgx")
-Debug/icons/pivot = SubResource("DPITexture_2eaw4")
-Debug/icons/resize = SubResource("DPITexture_s3ptj")
 FileDialog/colors/file_disabled_color = Color(0, 0, 0, 0.2)
 FileDialog/colors/file_icon_color = Color(0, 0, 0, 0.6)
 FileDialog/colors/folder_icon_color = Color(0, 0.47058824, 0.84313726, 1)
