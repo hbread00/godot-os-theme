@@ -119,7 +119,7 @@ _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\">
 "
 
 [sub_resource type="DPITexture" id="DPITexture_4pcxj"]
-_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"#d1d1d6\" fill-opacity=\".5\"/></svg>
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"6.5\" fill=\"#58585a\" stroke=\"#98989d\"/></svg>
 "
 
 [sub_resource type="DPITexture" id="DPITexture_uxh2j"]
@@ -127,7 +127,7 @@ _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\">
 "
 
 [sub_resource type="DPITexture" id="DPITexture_ldsy0"]
-_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><rect width=\"14\" height=\"14\" x=\"1\" y=\"1\" fill=\"#d1d1d6\" fill-opacity=\".5\" rx=\"2.333\"/></svg>
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><rect x=\"1.5\" y=\"1.5\" width=\"13\" height=\"13\" rx=\"2.5\" fill=\"#58585a\" stroke=\"#98989d\"/></svg>
 "
 
 [sub_resource type="DPITexture" id="DPITexture_wjpbr"]
@@ -157,7 +157,7 @@ _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"16\">
 "
 
 [sub_resource type="DPITexture" id="DPITexture_ryqwa"]
-_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"16\"><g fill-opacity=\".5\"><rect width=\"30\" height=\"14\" x=\"1\" y=\"1\" fill=\"#c7c7cc\" rx=\"7\"/><circle cx=\"8\" cy=\"8\" r=\"5\" fill=\"#fff\"/></g></svg>
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"16\"><rect x=\"1\" y=\"1\" width=\"30\" height=\"14\" rx=\"7\" fill=\"#66666b\"/><circle cx=\"8\" cy=\"8\" r=\"5\" fill=\"#fff\"/></svg>
 "
 
 [sub_resource type="DPITexture" id="DPITexture_rkl82"]
@@ -169,7 +169,7 @@ _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"16\">
 "
 
 [sub_resource type="DPITexture" id="DPITexture_ld11u"]
-_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"16\"><g fill-opacity=\".5\"><rect width=\"30\" height=\"14\" x=\"1\" y=\"1\" fill=\"#c7c7cc\" rx=\"7\"/><circle cx=\"24\" cy=\"8\" r=\"5\" fill=\"#fff\"/></g></svg>
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"16\"><rect x=\"1\" y=\"1\" width=\"30\" height=\"14\" rx=\"7\" fill=\"#66666b\"/><circle cx=\"24\" cy=\"8\" r=\"5\" fill=\"#fff\"/></svg>
 "
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qiacm"]
@@ -183,7 +183,7 @@ _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\">
 "
 
 [sub_resource type="DPITexture" id="DPITexture_xasob"]
-_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"#ff5d5d\" fill-opacity=\".5\"/></svg>
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"#fff\"/></svg>
 "
 
 [sub_resource type="DPITexture" id="DPITexture_0p1i4"]
@@ -196,6 +196,10 @@ _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"12\" height=\"12\">
 
 [sub_resource type="DPITexture" id="DPITexture_80hm0"]
 _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><path fill=\"gray\" d=\"M0 0v8h8V0zm8 8v8h8V8z\"/><path fill=\"#fff\" d=\"M8 0v8h8V0zm0 8H0v8h8z\"/></svg>
+"
+
+[sub_resource type="DPITexture" id="DPITexture_execution"]
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><path fill=\"none\" stroke=\"#ffffff\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\"1\" stroke-width=\"2\" d=\"m6 11 3-3-3-3\"/></svg>
 "
 
 [sub_resource type="DPITexture" id="DPITexture_g8c2g"]
@@ -1794,7 +1798,7 @@ CodeEdit/colors/completion_scroll_color = Color(0.45098, 0.45098, 0.47451, 1)
 CodeEdit/colors/completion_scroll_hovered_color = Color(0.780392, 0.780392, 0.8, 1)
 CodeEdit/colors/completion_selected_color = Color(0, 0.345098, 0.752941, 1)
 CodeEdit/colors/current_line_color = Color(1, 1, 1, 0.05098)
-CodeEdit/colors/executing_line_color = Color(0.203922, 0.780392, 0.34902, 0.188235)
+CodeEdit/colors/executing_line_color = Color(0.196, 0.843, 0.294, 1)
 CodeEdit/colors/folded_code_region_color = Color(1, 1, 1, 0.078431)
 CodeEdit/colors/font_color = Color(0.94902, 0.94902, 0.968627, 1)
 CodeEdit/colors/font_outline_color = Color(0, 0, 0, 0)
@@ -1812,7 +1816,7 @@ CodeEdit/icons/breakpoint = SubResource("DPITexture_xasob")
 CodeEdit/icons/can_fold = SubResource("DPITexture_0p1i4")
 CodeEdit/icons/can_fold_code_region = SubResource("DPITexture_awg3l")
 CodeEdit/icons/completion_color_bg = SubResource("DPITexture_80hm0")
-CodeEdit/icons/executing_line = SubResource("DPITexture_g8c2g")
+CodeEdit/icons/executing_line = SubResource("DPITexture_execution")
 CodeEdit/icons/folded = SubResource("DPITexture_g8c2g")
 CodeEdit/icons/folded_code_region = SubResource("DPITexture_tno7q")
 CodeEdit/icons/folded_eol_icon = SubResource("DPITexture_0e0xs")
@@ -1822,7 +1826,7 @@ CodeEdit/styles/completion = SubResource("StyleBoxFlat_0f1uj")
 CodeEdit/styles/focus = SubResource("StyleBoxFlat_xl55t")
 CodeEdit/styles/normal = SubResource("StyleBoxFlat_3t01y")
 CodeEdit/styles/read_only = SubResource("StyleBoxFlat_swx4d")
-ColorPicker/colors/focused_not_editing_cursor_color = Color(0, 0.478431, 1, 1)
+ColorPicker/colors/focused_not_editing_cursor_color = Color(0, 0.478431, 1, 0.06)
 ColorPicker/icons/add_preset = SubResource("DPITexture_051hp")
 ColorPicker/icons/bar_arrow = SubResource("DPITexture_1q6sx")
 ColorPicker/icons/color_copy = SubResource("DPITexture_tv1ng")
