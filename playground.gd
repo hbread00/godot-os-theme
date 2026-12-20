@@ -9,6 +9,8 @@ func _ready() -> void:
 		"Fluent Dark": preload("res://fluent/dark.tres"),
 		"Aqua Light": preload("res://aqua/light.tres"),
 		"Aqua Dark": preload("res://aqua/dark.tres"),
+		"Breeze Light": preload("res://breeze/light.tres"),
+		"Breeze Dark": preload("res://breeze/dark.tres"),
 	}
 	if not themes.values().has(theme):
 		themes["Scene theme"] = theme
