@@ -169,7 +169,7 @@ _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" 
 "
 
 [sub_resource type="DPITexture" id="DPITexture_xasob"]
-_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"#c50f1f\" fill-opacity=\".5\"/></svg>
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"#fff\"/></svg>
 "
 
 [sub_resource type="DPITexture" id="DPITexture_0p1i4"]
@@ -209,17 +209,17 @@ content_margin_left = 0.0
 content_margin_top = 0.0
 content_margin_right = 0.0
 content_margin_bottom = 0.0
-bg_color = Color(0.9764706, 0.9764706, 0.9764706, 1)
+bg_color = Color(0.15686275, 0.15686275, 0.15686275, 1)
 border_width_left = 1
 border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
-border_color = Color(0, 0, 0, 0.05882353)
+border_color = Color(0, 0, 0, 0.2)
 corner_radius_top_left = 4
 corner_radius_top_right = 4
 corner_radius_bottom_right = 4
 corner_radius_bottom_left = 4
-shadow_color = Color(0, 0, 0, 0.14117648)
+shadow_color = Color(0, 0, 0, 0.28)
 shadow_size = 16
 shadow_offset = Vector2(0, 8)
 
@@ -836,15 +836,15 @@ grow_begin = 0.0
 grow_end = 0.0
 
 [sub_resource type="DPITexture" id="DPITexture_lkok3"]
-_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"#0f6cbd\"/></svg>
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"#ffffff\" stroke=\"#bdbdbd\"/><circle cx=\"8\" cy=\"8\" r=\"4.5\" fill=\"#0f6cbd\"/></svg>
 "
 
 [sub_resource type="DPITexture" id="DPITexture_54vvk"]
-_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"#bdbdbd\"/></svg>
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"#ffffff\" stroke=\"#bdbdbd\"/><circle cx=\"8\" cy=\"8\" r=\"4.5\" fill=\"#bdbdbd\"/></svg>
 "
 
 [sub_resource type="DPITexture" id="DPITexture_2dh3p"]
-_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"#115ea3\"/></svg>
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"#ffffff\" stroke=\"#bdbdbd\"/><circle cx=\"8\" cy=\"8\" r=\"4.5\" fill=\"#115ea3\"/></svg>
 "
 
 [sub_resource type="DPITexture" id="DPITexture_watj8"]
@@ -1313,13 +1313,16 @@ corner_radius_top_left = 4
 corner_radius_top_right = 4
 corner_radius_bottom_right = 4
 corner_radius_bottom_left = 4
+shadow_color = Color(0, 0, 0, 0.14117648)
+shadow_size = 16
+shadow_offset = Vector2(0, 8)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_snw1s"]
 content_margin_left = 2.0
 content_margin_top = 2.0
 content_margin_right = 2.0
 content_margin_bottom = 2.0
-bg_color = Color(0, 0, 0, 0.44705883)
+bg_color = Color(0, 0, 0, 0.56)
 corner_radius_top_left = 4
 corner_radius_top_right = 4
 corner_radius_bottom_right = 4
@@ -1526,6 +1529,9 @@ corner_radius_top_left = 4
 corner_radius_top_right = 4
 corner_radius_bottom_right = 4
 corner_radius_bottom_left = 4
+shadow_color = Color(0, 0, 0, 0.14117648)
+shadow_size = 8
+shadow_offset = Vector2(0, 4)
 
 [sub_resource type="DPITexture" id="DPITexture_528vk"]
 _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\"><path fill=\"#000\" fill-opacity=\"0.89411765\" d=\"M4.15 6.35c.2.2.5.2.7 0L8 3.21l3.15 3.14a.5.5 0 0 0 .7-.7l-3.5-3.5a.5.5 0 0 0-.7 0l-3.5 3.5a.5.5 0 0 0 0 .7m0 3.3c.2-.2.5-.2.7 0L8 12.79l3.15-3.14a.5.5 0 0 1 .7.7l-3.5 3.5a.5.5 0 0 1-.7 0l-3.5-3.5a.5.5 0 0 1 0-.7\"/></svg>
@@ -1880,13 +1886,13 @@ CodeEdit/colors/breakpoint_color = Color(0.77254903, 0.05882353, 0.12156863, 1)
 CodeEdit/colors/caret_background_color = Color(1, 1, 1, 1)
 CodeEdit/colors/caret_color = Color(0, 0, 0, 0.89411765)
 CodeEdit/colors/code_folding_color = Color(0.38039216, 0.38039216, 0.38039216, 1)
-CodeEdit/colors/completion_background_color = Color(0.9764706, 0.9764706, 0.9764706, 1)
-CodeEdit/colors/completion_existing_color = Color(0.05882353, 0.42352942, 0.7411765, 0.16078432)
-CodeEdit/colors/completion_scroll_color = Color(0, 0, 0, 0.44705883)
-CodeEdit/colors/completion_scroll_hovered_color = Color(0, 0, 0, 0.44705883)
-CodeEdit/colors/completion_selected_color = Color(0, 0, 0, 0.03529412)
+CodeEdit/colors/completion_background_color = Color(0.15686275, 0.15686275, 0.15686275, 1)
+CodeEdit/colors/completion_existing_color = Color(0.27843136, 0.61960787, 0.9607843, 0.16078432)
+CodeEdit/colors/completion_scroll_color = Color(1, 1, 1, 0.54509807)
+CodeEdit/colors/completion_scroll_hovered_color = Color(1, 1, 1, 0.54509807)
+CodeEdit/colors/completion_selected_color = Color(1, 1, 1, 0.05882353)
 CodeEdit/colors/current_line_color = Color(0, 0, 0, 0.03529412)
-CodeEdit/colors/executing_line_color = Color(0.5058824, 0.45490196, 0, 1)
+CodeEdit/colors/executing_line_color = Color(0.34, 0.27, 0, 1)
 CodeEdit/colors/folded_code_region_color = Color(0.92156863, 0.9529412, 0.9882353, 1)
 CodeEdit/colors/font_color = Color(0, 0, 0, 0.89411765)
 CodeEdit/colors/font_outline_color = Color(0, 0, 0, 1)
