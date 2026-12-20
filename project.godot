@@ -13,6 +13,7 @@ config_version=5
 config/name="godot-ui-theme"
 run/main_scene="uid://dcuepod0igqag"
 config/features=PackedStringArray("4.8", "GL Compatibility")
+run/low_processor_mode=true
 
 [debug]
 
