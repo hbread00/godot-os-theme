@@ -307,7 +307,7 @@ _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\">
 "
 
 [sub_resource type="DPITexture" id="DPITexture_c6bnh"]
-_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"12\" height=\"12\"><circle cx=\"6\" cy=\"6\" r=\"5\" fill=\"none\" stroke=\"#fff\"/><circle cx=\"6\" cy=\"6\" r=\"4\" fill=\"none\" stroke=\"#000\"/></svg>
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"12\" height=\"12\"><circle cx=\"6\" cy=\"6\" r=\"4.5\" fill=\"none\" stroke=\"#fff\"/><circle cx=\"6\" cy=\"6\" r=\"3.5\" fill=\"none\" stroke=\"#000\"/></svg>
 "
 
 [sub_resource type="DPITexture" id="DPITexture_wqemk"]
@@ -623,6 +623,11 @@ content_margin_top = 0.0
 content_margin_right = 0.0
 content_margin_bottom = 0.0
 bg_color = Color(0.564706, 0.564706, 0.584314, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.780392, 0.780392, 0.8, 1)
 corner_radius_top_left = 3
 corner_radius_top_right = 3
 corner_radius_bottom_right = 3
@@ -697,7 +702,7 @@ content_margin_bottom = 4.0
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2dh3p"]
 
 [sub_resource type="DPITexture" id="DPITexture_a07n1"]
-_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"10\" height=\"10\"><circle cx=\"5\" cy=\"5\" r=\"5\" fill=\"#fff\"/><circle cx=\"5\" cy=\"5\" r=\"3.667\" fill=\"#b2b2b2\" fill-opacity=\".65\"/></svg>
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"10\" height=\"10\"><circle cx=\"5\" cy=\"5\" r=\"4\" fill=\"#fff\"/><circle cx=\"5\" cy=\"5\" r=\"3\" fill=\"#b2b2b2\" fill-opacity=\".65\"/></svg>
 "
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wpiao"]
@@ -818,15 +823,15 @@ content_margin_bottom = 0.0
 color = Color(1, 1, 1, 0.121569)
 
 [sub_resource type="DPITexture" id="DPITexture_lkok3"]
-_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#b8b8be\" stroke-width=\"1\"/></svg>
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"6.5\" fill=\"#ffffff\" fill-opacity=\"1\" stroke=\"#b8b8be\" stroke-width=\"1\"/></svg>
 "
 
 [sub_resource type="DPITexture" id="DPITexture_54vvk"]
-_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"#828289\" fill-opacity=\".37\" stroke=\"#b8b8be\" stroke-width=\"1\"/></svg>
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"6.5\" fill=\"#828289\" fill-opacity=\".37\" stroke=\"#b8b8be\" stroke-width=\"1\"/></svg>
 "
 
 [sub_resource type="DPITexture" id="DPITexture_2dh3p"]
-_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"#ffffff\" stroke=\"#007aff\" stroke-width=\"1\"/></svg>
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><circle cx=\"8\" cy=\"8\" r=\"6.5\" fill=\"#ffffff\" stroke=\"#007aff\" stroke-width=\"1\"/></svg>
 "
 
 [sub_resource type="DPITexture" id="DPITexture_watj8"]
