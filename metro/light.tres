@@ -10,7 +10,6 @@ border_width_left = 1
 border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
-corner_detail = 1
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_disabled"]
 content_margin_left = 4.0
@@ -325,7 +324,6 @@ corner_radius_top_left = 256
 corner_radius_top_right = 256
 corner_radius_bottom_right = 256
 corner_radius_bottom_left = 256
-corner_detail = 20
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_color_preset_fg"]
 content_margin_left = 2.0
@@ -333,7 +331,6 @@ content_margin_top = 2.0
 content_margin_right = 2.0
 content_margin_bottom = 2.0
 bg_color = Color(1, 1, 1, 1)
-corner_detail = 2
 anti_aliasing = false
 
 [sub_resource type="DPITexture" id="DPITexture_edsq4"]
@@ -422,7 +419,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0, 0, 0, 0.2)
-corner_detail = 5
 
 [sub_resource type="DPITexture" id="DPITexture_metro_arrow_right_mirrored"]
 _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"-1024 -1024 4096 4096\"><path fill=\"#000\" fill-opacity=\"0.8\" d=\"M1699 249l-775 775 775 775-241 242L441 1024 1458 7l241 242z\"/></svg>
@@ -454,7 +450,6 @@ border_width_left = 1
 border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_foldable_title_collapsed_hover"]
 content_margin_left = 4.0
@@ -462,7 +457,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0.9019608, 0.9019608, 0.9019608, 1)
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_foldable_title_collapsed"]
 content_margin_left = 4.0
@@ -470,7 +464,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0.9490196, 0.9490196, 0.9490196, 1)
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_foldable_title_hover"]
 content_margin_left = 4.0
@@ -478,7 +471,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0.9019608, 0.9019608, 0.9019608, 1)
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_foldable_title"]
 content_margin_left = 4.0
@@ -486,7 +478,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0.9490196, 0.9490196, 0.9490196, 1)
-corner_detail = 5
 
 [sub_resource type="DPITexture" id="DPITexture_m6xig"]
 _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 2048 2048\"><path fill=\"#000\" d=\"M1792 128v1664H128V128h1664zm-128 128h-384v384h384V256zm-512 896V768H768v384h384zm-384 128v384h384v-384H768zM640 768H256v384h384V768zm512-128V256H768v384h384zm128 512h384V768h-384v384zM256 256v384h384V256H256zm0 1408h384v-384H256v384zm1408 0v-384h-384v384h384z\"/></svg>
@@ -526,7 +517,6 @@ border_width_left = 1
 border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_graph_panel"]
 content_margin_left = 4.0
@@ -538,7 +528,6 @@ border_width_left = 1
 border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
-corner_detail = 5
 
 [sub_resource type="DPITexture" id="DPITexture_7i5db"]
 _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><path fill=\"none\" stroke=\"#fefffe\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".65\" stroke-width=\"2\" d=\"M4 11V4h7\"/><circle cx=\"7.5\" cy=\"7.5\" r=\"1.5\" fill=\"#b2b2b2\" fill-opacity=\".65\"/></svg>
@@ -555,7 +544,6 @@ border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
 border_color = Color(0, 0.47058824, 0.84313726, 1)
-corner_detail = 1
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_graph_minimap_node"]
 content_margin_left = 0.0
@@ -575,7 +563,6 @@ border_width_left = 1
 border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
-corner_detail = 5
 
 [sub_resource type="DPITexture" id="DPITexture_617qf"]
 _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><path fill=\"none\" stroke=\"#fefffe\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-opacity=\".65\" stroke-width=\"2\" d=\"M11 4v7H4\"/><circle cx=\"7.5\" cy=\"7.5\" r=\"1.5\" fill=\"#b2b2b2\" fill-opacity=\".65\"/></svg>
@@ -591,7 +578,6 @@ border_width_left = 1
 border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
-corner_detail = 5
 expand_margin_top = 38.0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_graph_frame_panel_selected"]
@@ -605,7 +591,6 @@ border_width_top = 2
 border_width_right = 2
 border_width_bottom = 2
 border_color = Color(0, 0.47058824, 0.84313726, 1)
-corner_detail = 5
 expand_margin_top = 38.0
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0qwmj"]
@@ -636,7 +621,6 @@ border_width_left = 1
 border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_graph_node_panel_selected"]
 content_margin_left = 18.0
@@ -649,7 +633,6 @@ border_width_top = 2
 border_width_right = 2
 border_width_bottom = 2
 border_color = Color(0, 0.47058824, 0.84313726, 1)
-corner_detail = 5
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_t386u"]
 content_margin_left = 0.0
@@ -663,7 +646,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0.9019608, 0.9019608, 0.9019608, 1)
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_graph_node_titlebar_selected"]
 content_margin_left = 18.0
@@ -672,7 +654,6 @@ content_margin_right = 18.0
 content_margin_bottom = 12.0
 bg_color = Color(0, 0.47058824, 0.84313726, 0.2)
 border_color = Color(0.325, 0.325, 0.325, 0.6)
-corner_detail = 5
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_54vvk"]
 content_margin_left = 0.0
@@ -792,7 +773,6 @@ border_width_top = 2
 border_width_right = 2
 border_width_bottom = 2
 border_color = Color(0, 0, 0, 0.2)
-corner_detail = 5
 expand_margin_left = 2.0
 expand_margin_top = 2.0
 expand_margin_right = 2.0
@@ -804,7 +784,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0, 0, 0, 0.02)
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_list_disabled_hovered"]
 content_margin_left = 4.0
@@ -812,7 +791,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0, 0, 0, 0.05)
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_item_list_hovered"]
 content_margin_left = 4.0
@@ -820,7 +798,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0, 0, 0, 0.1)
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_item_list_hovered_selected"]
 content_margin_left = 4.0
@@ -828,7 +805,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0, 0.47058824, 0.84313726, 0.6)
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_item_list_hovered_selected_focus"]
 content_margin_left = 4.0
@@ -836,7 +812,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0, 0.47058824, 0.84313726, 0.6)
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_list_panel"]
 content_margin_left = 4.0
@@ -848,7 +823,6 @@ border_width_left = 1
 border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_item_list_selected"]
 content_margin_left = 4.0
@@ -856,7 +830,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0, 0.47058824, 0.84313726, 0.4)
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_item_list_selected_focus"]
 content_margin_left = 4.0
@@ -864,7 +837,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0, 0.47058824, 0.84313726, 0.4)
-corner_detail = 5
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_l56lp"]
 
@@ -878,7 +850,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0, 0, 0, 0)
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_menu_hover"]
 content_margin_left = 4.0
@@ -886,7 +857,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0, 0, 0, 0.1)
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_menu_bar_normal"]
 content_margin_left = 4.0
@@ -894,7 +864,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0, 0, 0, 0)
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_menu_pressed"]
 content_margin_left = 4.0
@@ -902,7 +871,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0, 0, 0, 0.2)
-corner_detail = 5
 
 [sub_resource type="DPITexture" id="DPITexture_metro_option_button_arrow"]
 _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"12\" height=\"12\" viewBox=\"-512 -512 3072 3072\"><path fill=\"#000\" d=\"M1024 1657L25 658l121-121 878 878 878-878 121 121-999 999z\"/></svg>
@@ -1014,7 +982,6 @@ border_width_left = 1
 border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_panel_container"]
 content_margin_left = 0.0
@@ -1026,7 +993,6 @@ border_width_left = 1
 border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_popup_dialog_panel"]
 content_margin_left = 4.0
@@ -1038,7 +1004,6 @@ border_width_left = 1
 border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
-corner_detail = 5
 
 [sub_resource type="DPITexture" id="DPITexture_metro_menu_indeterminate"]
 _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 2048 2048\"><g transform=\"translate(128 128) scale(.875)\"><path fill=\"#0078d7\" d=\"M2048 0v2048H0V0h2048zm-128 128H128v1792h1792V128z\"/><path fill=\"#0078d7\" d=\"M1536 512v1024H512V512h1024z\"/></g></svg>
@@ -1066,7 +1031,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0, 0, 0, 0.1)
-corner_detail = 5
 
 [sub_resource type="StyleBoxLine" id="StyleBoxLine_metro_menu_separator"]
 content_margin_left = 4.0
@@ -1085,7 +1049,6 @@ border_width_left = 1
 border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_popup_panel"]
 content_margin_left = 4.0
@@ -1097,7 +1060,6 @@ border_width_left = 1
 border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_progress_track"]
 content_margin_left = 2.0
@@ -1221,7 +1183,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0, 0, 0, 0.1)
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_tab_disabled"]
 content_margin_left = 10.0
@@ -1232,7 +1193,6 @@ bg_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
 border_width_left = 1
 border_width_right = 1
 border_color = Color(0.9019608, 0.9019608, 0.9019608, 0)
-corner_detail = 1
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_tab_focus"]
 content_margin_left = 4.0
@@ -1259,7 +1219,6 @@ bg_color = Color(0.9019608, 0.9019608, 0.9019608, 0)
 border_width_left = 1
 border_width_right = 1
 border_color = Color(0.8, 0.8, 0.8, 0)
-corner_detail = 1
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_tab_selected"]
 content_margin_left = 10.0
@@ -1269,7 +1228,6 @@ content_margin_bottom = 4.0
 bg_color = Color(1, 1, 1, 0)
 border_width_top = 2
 border_color = Color(0, 0, 0, 0)
-corner_detail = 1
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_tab_unselected"]
 content_margin_left = 10.0
@@ -1280,7 +1238,6 @@ bg_color = Color(0.9490196, 0.9490196, 0.9490196, 0)
 border_width_left = 1
 border_width_right = 1
 border_color = Color(0.8, 0.8, 0.8, 0)
-corner_detail = 1
 
 [sub_resource type="DPITexture" id="DPITexture_metro_tab_menu"]
 _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 2048 2048\"><path fill=\"#000\" fill-opacity=\"0.8\" d=\"M1024 1664q27 0 50 10t40 27 28 41 10 50q0 27-10 50t-27 40-41 28-50 10q-27 0-50-10t-40-27-28-41-10-50q0-27 10-50t27-40 41-28 50-10zm0-768q27 0 50 10t40 27 28 41 10 50q0 27-10 50t-27 40-41 28-50 10q-27 0-50-10t-40-27-28-41-10-50q0-27 10-50t27-40 41-28 50-10zm0-512q-27 0-50-10t-40-27-28-41-10-50q0-27 10-50t27-40 41-28 50-10q27 0 50 10t40 27 28 41 10 50q0 27-10 50t-27 40-41 28-50 10z\"/></svg>
@@ -1297,7 +1254,6 @@ border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
 border_color = Color(0.8, 0.8, 0.8, 0)
-corner_detail = 5
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_p36c7"]
 content_margin_left = 0.0
@@ -1315,7 +1271,6 @@ border_width_left = 1
 border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
-corner_detail = 5
 
 [sub_resource type="DPITexture" id="DPITexture_metro_tree_updown"]
 _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 2048 2048\"><path fill=\"#000\" d=\"M1024 219L429 813l-90-90 685-686 685 686-90 90-595-594zm0 1610l595-594 90 90-685 686-685-686 90-90 595 594z\"/></svg>
@@ -1327,7 +1282,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0, 0, 0, 0.1)
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_tree_hovered_dimmed"]
 content_margin_left = 4.0
@@ -1335,7 +1289,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0, 0, 0, 0.05)
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_tree_hovered_selected"]
 content_margin_left = 4.0
@@ -1343,7 +1296,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0, 0.47058824, 0.84313726, 0.6)
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_tree_hovered_selected_focus"]
 content_margin_left = 4.0
@@ -1351,7 +1303,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0, 0.47058824, 0.84313726, 0.6)
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_tree_panel"]
 content_margin_left = 4.0
@@ -1363,7 +1314,6 @@ border_width_left = 1
 border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_tree_selected"]
 content_margin_left = 4.0
@@ -1371,7 +1321,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0, 0.47058824, 0.84313726, 0.4)
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_tree_selected_focus"]
 content_margin_left = 4.0
@@ -1379,7 +1328,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0, 0.47058824, 0.84313726, 0.4)
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_tree_title_button_hover"]
 content_margin_left = 4.0
@@ -1387,7 +1335,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0, 0, 0, 0.1)
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_tree_title_button_normal"]
 content_margin_left = 4.0
@@ -1395,7 +1342,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0, 0, 0, 0)
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_tree_title_button_pressed"]
 content_margin_left = 4.0
@@ -1403,7 +1349,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 bg_color = Color(0, 0, 0, 0.2)
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_metro_scroll_v_grabber"]
 content_margin_left = 4.0
@@ -1495,7 +1440,6 @@ border_width_left = 1
 border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
-corner_detail = 5
 expand_margin_left = 8.0
 expand_margin_top = 32.0
 expand_margin_right = 8.0
@@ -1512,7 +1456,6 @@ border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
 border_color = Color(0.9019608, 0.9019608, 0.9019608, 1)
-corner_detail = 5
 expand_margin_left = 8.0
 expand_margin_top = 32.0
 expand_margin_right = 8.0

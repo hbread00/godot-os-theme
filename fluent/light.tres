@@ -236,7 +236,6 @@ corner_radius_top_left = 4
 corner_radius_top_right = 4
 corner_radius_bottom_right = 4
 corner_radius_bottom_left = 4
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3t01y"]
 content_margin_left = 4.0
@@ -861,7 +860,6 @@ corner_radius_top_left = 2
 corner_radius_top_right = 2
 corner_radius_bottom_right = 2
 corner_radius_bottom_left = 2
-corner_detail = 5
 expand_margin_top = -2.0
 expand_margin_bottom = -2.0
 
@@ -875,7 +873,6 @@ corner_radius_top_left = 2
 corner_radius_top_right = 2
 corner_radius_bottom_right = 2
 corner_radius_bottom_left = 2
-corner_detail = 5
 expand_margin_top = -2.0
 expand_margin_bottom = -2.0
 
@@ -889,7 +886,6 @@ corner_radius_top_left = 2
 corner_radius_top_right = 2
 corner_radius_bottom_right = 2
 corner_radius_bottom_left = 2
-corner_detail = 5
 expand_margin_top = -2.0
 expand_margin_bottom = -2.0
 
@@ -1089,7 +1085,6 @@ corner_radius_top_left = 4
 corner_radius_top_right = 4
 corner_radius_bottom_right = 4
 corner_radius_bottom_left = 4
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jptkq"]
 content_margin_left = 8.0
@@ -1106,7 +1101,6 @@ corner_radius_top_left = 4
 corner_radius_top_right = 4
 corner_radius_bottom_right = 4
 corner_radius_bottom_left = 4
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7i5db"]
 content_margin_left = 8.0
@@ -1123,7 +1117,6 @@ corner_radius_top_left = 4
 corner_radius_top_right = 4
 corner_radius_bottom_right = 4
 corner_radius_bottom_left = 4
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ffxns"]
 content_margin_left = 8.0
@@ -1140,7 +1133,6 @@ corner_radius_top_left = 4
 corner_radius_top_right = 4
 corner_radius_bottom_right = 4
 corner_radius_bottom_left = 4
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_via5w"]
 content_margin_left = 8.0
@@ -1157,7 +1149,6 @@ corner_radius_top_left = 4
 corner_radius_top_right = 4
 corner_radius_bottom_right = 4
 corner_radius_bottom_left = 4
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h3j2a"]
 content_margin_left = 8.0
@@ -1174,7 +1165,6 @@ corner_radius_top_left = 4
 corner_radius_top_right = 4
 corner_radius_bottom_right = 4
 corner_radius_bottom_left = 4
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eqq57"]
 content_margin_left = 8.0
@@ -1191,7 +1181,6 @@ corner_radius_top_left = 4
 corner_radius_top_right = 4
 corner_radius_bottom_right = 4
 corner_radius_bottom_left = 4
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m8pyn"]
 content_margin_left = 8.0
@@ -1208,7 +1197,6 @@ corner_radius_top_left = 4
 corner_radius_top_right = 4
 corner_radius_bottom_right = 4
 corner_radius_bottom_left = 4
-corner_detail = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wjpbr"]
 content_margin_left = 0.0
@@ -1338,7 +1326,6 @@ corner_radius_top_left = 4
 corner_radius_top_right = 4
 corner_radius_bottom_right = 4
 corner_radius_bottom_left = 4
-corner_detail = 6
 
 [sub_resource type="Image" id="Image_jptkq"]
 data = {
@@ -1378,7 +1365,6 @@ corner_radius_top_left = 4
 corner_radius_top_right = 4
 corner_radius_bottom_right = 4
 corner_radius_bottom_left = 4
-corner_detail = 5
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_watj8"]
 
@@ -1735,7 +1721,6 @@ corner_radius_top_left = 2
 corner_radius_top_right = 2
 corner_radius_bottom_right = 2
 corner_radius_bottom_left = 2
-corner_detail = 5
 expand_margin_left = -2.0
 expand_margin_right = -2.0
 
@@ -1749,7 +1734,6 @@ corner_radius_top_left = 2
 corner_radius_top_right = 2
 corner_radius_bottom_right = 2
 corner_radius_bottom_left = 2
-corner_detail = 5
 expand_margin_left = -2.0
 expand_margin_right = -2.0
 
@@ -1763,7 +1747,6 @@ corner_radius_top_left = 2
 corner_radius_top_right = 2
 corner_radius_bottom_right = 2
 corner_radius_bottom_left = 2
-corner_detail = 5
 expand_margin_left = -2.0
 expand_margin_right = -2.0
 
