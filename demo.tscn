@@ -1,0 +1,920 @@
+[gd_scene format=3 uid="uid://bqhbmdss464qf"]
+
+[ext_resource type="Script" uid="uid://46aqsato4mo8" path="res://demo.gd" id="2_script"]
+
+[sub_resource type="ButtonGroup" id="ButtonGroup_choices"]
+
+[node name="Demo" type="Panel" unique_id=1829741214]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_script")
+
+[node name="Screen" type="ScrollContainer" parent="." unique_id=1733267671]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+follow_focus = true
+
+[node name="Margin" type="MarginContainer" parent="Screen" unique_id=459013857]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 16
+
+[node name="Gallery" type="VBoxContainer" parent="Screen/Margin" unique_id=230339280]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Toolbar" type="HBoxContainer" parent="Screen/Margin/Gallery" unique_id=1689056609]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Title" type="Label" parent="Screen/Margin/Gallery/Toolbar" unique_id=473720285]
+layout_mode = 2
+theme_override_font_sizes/font_size = 23
+text = "Theme Gallery"
+
+[node name="MenuDivider" type="VSeparator" parent="Screen/Margin/Gallery/Toolbar" unique_id=1115016992]
+layout_mode = 2
+
+[node name="Menus" type="MenuBar" parent="Screen/Margin/Gallery/Toolbar" unique_id=1231203012]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="File" type="PopupMenu" parent="Screen/Margin/Gallery/Toolbar/Menus" unique_id=1490158849]
+unique_name_in_owner = true
+item_count = 5
+item_0/text = "Open file…"
+item_0/id = 0
+item_1/text = "Open recent"
+item_1/id = 1
+item_2/id = -1
+item_2/separator = true
+item_3/text = "Save"
+item_3/id = 3
+item_3/disabled = true
+item_4/text = "Save as…"
+item_4/id = 4
+item_4/disabled = true
+
+[node name="Recent" type="PopupMenu" parent="Screen/Margin/Gallery/Toolbar/Menus/File" unique_id=1197085419]
+item_count = 1
+item_0/text = "No recent files"
+item_0/id = 0
+item_0/disabled = true
+
+[node name="Window" type="PopupMenu" parent="Screen/Margin/Gallery/Toolbar/Menus" unique_id=1137290469]
+item_count = 4
+item_0/text = "New window…"
+item_0/id = 0
+item_1/id = -1
+item_1/separator = true
+item_2/text = "Minimize"
+item_2/id = 2
+item_2/disabled = true
+item_3/text = "Maximize"
+item_3/id = 3
+item_3/disabled = true
+
+[node name="ActionDivider" type="VSeparator" parent="Screen/Margin/Gallery/Toolbar" unique_id=1304833485]
+layout_mode = 2
+
+[node name="Dialogs" type="HBoxContainer" parent="Screen/Margin/Gallery/Toolbar" unique_id=733118647]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Alert" type="Button" parent="Screen/Margin/Gallery/Toolbar/Dialogs" unique_id=429826194]
+custom_minimum_size = Vector2(72, 0)
+layout_mode = 2
+text = "Alert"
+
+[node name="Confirm" type="Button" parent="Screen/Margin/Gallery/Toolbar/Dialogs" unique_id=659250814]
+custom_minimum_size = Vector2(88, 0)
+layout_mode = 2
+text = "Confirm"
+
+[node name="Popup" type="Button" parent="Screen/Margin/Gallery/Toolbar/Dialogs" unique_id=2005820397]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+tooltip_text = "PopupPanel"
+text = "Popup panel"
+
+[node name="Spacer" type="Control" parent="Screen/Margin/Gallery/Toolbar" unique_id=1380708843]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ThemeLabel" type="Label" parent="Screen/Margin/Gallery/Toolbar" unique_id=207116083]
+layout_mode = 2
+text = "Theme"
+
+[node name="Themes" type="OptionButton" parent="Screen/Margin/Gallery/Toolbar" unique_id=1250046086]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(168, 0)
+layout_mode = 2
+size_flags_vertical = 4
+selected = 0
+item_count = 7
+popup/item_0/text = "None"
+popup/item_0/id = 0
+popup/item_1/text = "Metro"
+popup/item_1/id = 1
+popup/item_2/text = "Fluent"
+popup/item_2/id = 2
+popup/item_3/text = "Aqua"
+popup/item_3/id = 3
+popup/item_4/text = "Breeze"
+popup/item_4/id = 4
+popup/item_5/text = "Material"
+popup/item_5/id = 5
+popup/item_6/text = "Adwaita"
+popup/item_6/id = 6
+
+[node name="Divider" type="VSeparator" parent="Screen/Margin/Gallery/Toolbar" unique_id=1813072263]
+layout_mode = 2
+
+[node name="Dark" type="CheckButton" parent="Screen/Margin/Gallery/Toolbar" unique_id=414631067]
+unique_name_in_owner = true
+layout_mode = 2
+tooltip_text = "Switch between light and dark themes"
+text = "Dark"
+
+[node name="Columns" type="HBoxContainer" parent="Screen/Margin/Gallery" unique_id=921154216]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 14
+
+[node name="Controls" type="VBoxContainer" parent="Screen/Margin/Gallery/Columns" unique_id=752428253]
+custom_minimum_size = Vector2(324, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 14
+
+[node name="Buttons" type="PanelContainer" parent="Screen/Margin/Gallery/Columns/Controls" unique_id=109594488]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Inset" type="MarginContainer" parent="Screen/Margin/Gallery/Columns/Controls/Buttons" unique_id=1233241209]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 12
+
+[node name="Body" type="VBoxContainer" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset" unique_id=1972686841]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Header" type="HBoxContainer" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body" unique_id=1533626783]
+custom_minimum_size = Vector2(0, 31)
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Title" type="Label" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body/Header" unique_id=1162513240]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 19
+text = "Buttons & choices"
+
+[node name="Menu" type="MenuButton" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body/Header" unique_id=1824200401]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"FlatMenuButton"
+text = "Menu"
+item_count = 4
+popup/item_0/text = "Rulers"
+popup/item_0/checkable = 1
+popup/item_0/checked = true
+popup/item_0/id = 0
+popup/item_1/text = "Guides"
+popup/item_1/checkable = 1
+popup/item_1/id = 1
+popup/item_2/id = -1
+popup/item_2/separator = true
+popup/item_3/text = "Lock guides"
+popup/item_3/id = 3
+popup/item_3/disabled = true
+
+[node name="Actions" type="HBoxContainer" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body" unique_id=550531770]
+layout_mode = 2
+theme_override_constants/separation = 7
+
+[node name="Button" type="Button" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body/Actions" unique_id=2103478677]
+layout_mode = 2
+size_flags_horizontal = 3
+tooltip_text = "AcceptDialog"
+text = "Button"
+
+[node name="Toggle" type="Button" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body/Actions" unique_id=719498275]
+layout_mode = 2
+size_flags_horizontal = 3
+toggle_mode = true
+button_pressed = true
+text = "Toggle"
+
+[node name="Disabled" type="Button" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body/Actions" unique_id=1564888510]
+layout_mode = 2
+size_flags_horizontal = 3
+disabled = true
+text = "Disabled"
+
+[node name="Flat" type="Button" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body/Actions" unique_id=611811451]
+layout_mode = 2
+size_flags_horizontal = 3
+tooltip_text = "Flat button · ConfirmationDialog"
+theme_type_variation = &"FlatButton"
+text = "Flat"
+flat = true
+
+[node name="Choices" type="GridContainer" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body" unique_id=84869828]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 4
+columns = 3
+
+[node name="Check1" type="CheckBox" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body/Choices" unique_id=1170986542]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+button_pressed = true
+text = "Checked"
+
+[node name="Check2" type="CheckBox" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body/Choices" unique_id=1820166824]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "Off"
+
+[node name="Check3" type="CheckBox" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body/Choices" unique_id=2021408096]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+disabled = true
+button_pressed = true
+text = "Disabled"
+
+[node name="Radio1" type="CheckBox" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body/Choices" unique_id=750356133]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+button_pressed = true
+button_group = SubResource("ButtonGroup_choices")
+text = "Radio A"
+
+[node name="Radio2" type="CheckBox" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body/Choices" unique_id=126155172]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+button_group = SubResource("ButtonGroup_choices")
+text = "Radio B"
+
+[node name="Radio3" type="CheckBox" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body/Choices" unique_id=1906469769]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+disabled = true
+button_group = SubResource("ButtonGroup_choices")
+text = "Disabled"
+
+[node name="Switch1" type="CheckButton" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body/Choices" unique_id=1080386959]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+button_pressed = true
+text = "On"
+
+[node name="Switch2" type="CheckButton" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body/Choices" unique_id=59807807]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "Off"
+
+[node name="Switch3" type="CheckButton" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body/Choices" unique_id=1621534620]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+disabled = true
+button_pressed = true
+text = "Locked"
+
+[node name="Divider" type="HSeparator" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body" unique_id=1468535882]
+layout_mode = 2
+
+[node name="Links" type="HBoxContainer" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body" unique_id=881648538]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="OpenFile" type="LinkButton" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body/Links" unique_id=1027541042]
+layout_mode = 2
+tooltip_text = "FileDialog"
+text = "Open file"
+
+[node name="Disabled" type="LinkButton" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body/Links" unique_id=505880764]
+layout_mode = 2
+disabled = true
+text = "Disabled link"
+
+[node name="Spacer" type="Control" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body/Links" unique_id=323663467]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Tooltip" type="Label" parent="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body/Links" unique_id=269232904]
+layout_mode = 2
+tooltip_text = "This is a themed tooltip."
+mouse_filter = 1
+mouse_default_cursor_shape = 16
+text = "Hover me"
+
+[node name="Ranges" type="PanelContainer" parent="Screen/Margin/Gallery/Columns/Controls" unique_id=1502836471]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Inset" type="MarginContainer" parent="Screen/Margin/Gallery/Columns/Controls/Ranges" unique_id=647817359]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 12
+
+[node name="Body" type="VBoxContainer" parent="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset" unique_id=1122011254]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Header" type="HBoxContainer" parent="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body" unique_id=305699900]
+custom_minimum_size = Vector2(0, 31)
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Title" type="Label" parent="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body/Header" unique_id=442169284]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 19
+text = "Sliders & progress"
+
+[node name="Amount" type="SpinBox" parent="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body/Header" unique_id=880947726]
+custom_minimum_size = Vector2(96, 0)
+layout_mode = 2
+value = 62.0
+suffix = "%"
+
+[node name="Tracks" type="HBoxContainer" parent="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body" unique_id=104642645]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 14
+
+[node name="Horizontal" type="VBoxContainer" parent="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body/Tracks" unique_id=1646962193]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="Level" type="HSlider" parent="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body/Tracks/Horizontal" unique_id=1993106938]
+layout_mode = 2
+value = 62.0
+tick_count = 6
+ticks_on_borders = true
+
+[node name="ReadOnly" type="HBoxContainer" parent="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body/Tracks/Horizontal" unique_id=400758480]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Label" type="Label" parent="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body/Tracks/Horizontal/ReadOnly" unique_id=518492834]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Read only"
+
+[node name="Amount" type="SpinBox" parent="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body/Tracks/Horizontal/ReadOnly" unique_id=1715520349]
+custom_minimum_size = Vector2(87, 0)
+layout_mode = 2
+value = 38.0
+editable = false
+suffix = "%"
+
+[node name="Locked" type="HSlider" parent="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body/Tracks/Horizontal" unique_id=1798359237]
+layout_mode = 2
+value = 38.0
+editable = false
+
+[node name="Scroll" type="HScrollBar" parent="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body/Tracks/Horizontal" unique_id=48619204]
+custom_minimum_size = Vector2(0, 14)
+layout_mode = 2
+page = 30.0
+value = 25.0
+
+[node name="Progress" type="ProgressBar" parent="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body/Tracks/Horizontal" unique_id=917904522]
+layout_mode = 2
+value = 62.0
+
+[node name="Busy" type="ProgressBar" parent="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body/Tracks/Horizontal" unique_id=937478417]
+custom_minimum_size = Vector2(0, 12)
+layout_mode = 2
+show_percentage = false
+indeterminate = true
+editor_preview_indeterminate = false
+
+[node name="Divider" type="VSeparator" parent="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body/Tracks" unique_id=1620918447]
+layout_mode = 2
+
+[node name="Vertical" type="VBoxContainer" parent="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body/Tracks" unique_id=885392173]
+custom_minimum_size = Vector2(88, 0)
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Sliders" type="HBoxContainer" parent="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body/Tracks/Vertical" unique_id=693270512]
+custom_minimum_size = Vector2(0, 84)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="Level" type="VSlider" parent="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body/Tracks/Vertical/Sliders" unique_id=1027273861]
+layout_mode = 2
+value = 62.0
+
+[node name="Locked" type="VSlider" parent="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body/Tracks/Vertical/Sliders" unique_id=1257357505]
+layout_mode = 2
+value = 38.0
+editable = false
+
+[node name="Scroll" type="VScrollBar" parent="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body/Tracks/Vertical/Sliders" unique_id=1742034810]
+custom_minimum_size = Vector2(14, 0)
+layout_mode = 2
+page = 30.0
+value = 40.0
+
+[node name="Joystick" type="VirtualJoystick" parent="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body/Tracks/Vertical" unique_id=1253338137]
+custom_minimum_size = Vector2(84, 84)
+layout_mode = 2
+joystick_size = 82.0
+tip_size = 38.0
+
+[node name="Editors" type="VBoxContainer" parent="Screen/Margin/Gallery/Columns" unique_id=101351324]
+custom_minimum_size = Vector2(380, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.16
+theme_override_constants/separation = 14
+
+[node name="Text" type="PanelContainer" parent="Screen/Margin/Gallery/Columns/Editors" unique_id=788229061]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Inset" type="MarginContainer" parent="Screen/Margin/Gallery/Columns/Editors/Text" unique_id=157499376]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 12
+
+[node name="Body" type="VBoxContainer" parent="Screen/Margin/Gallery/Columns/Editors/Text/Inset" unique_id=1513240622]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Header" type="HBoxContainer" parent="Screen/Margin/Gallery/Columns/Editors/Text/Inset/Body" unique_id=671013416]
+custom_minimum_size = Vector2(0, 31)
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Title" type="Label" parent="Screen/Margin/Gallery/Columns/Editors/Text/Inset/Body/Header" unique_id=1296833683]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 19
+text = "Text inputs"
+
+[node name="Sample" type="RichTextLabel" parent="Screen/Margin/Gallery/Columns/Editors/Text/Inset/Body/Header" unique_id=624308041]
+custom_minimum_size = Vector2(208, 26)
+layout_mode = 2
+size_flags_vertical = 4
+focus_mode = 2
+bbcode_enabled = true
+text = "[right][b]Bold[/b]   [i]Italic[/i]   [u]Underline[/u][/right]"
+selection_enabled = true
+
+[node name="Fields" type="GridContainer" parent="Screen/Margin/Gallery/Columns/Editors/Text/Inset/Body" unique_id=193175415]
+layout_mode = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+columns = 2
+
+[node name="Placeholder" type="LineEdit" parent="Screen/Margin/Gallery/Columns/Editors/Text/Inset/Body/Fields" unique_id=249286329]
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "Placeholder"
+
+[node name="Clear" type="LineEdit" parent="Screen/Margin/Gallery/Columns/Editors/Text/Inset/Body/Fields" unique_id=525031611]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Clear text"
+clear_button_enabled = true
+
+[node name="ReadOnly" type="LineEdit" parent="Screen/Margin/Gallery/Columns/Editors/Text/Inset/Body/Fields" unique_id=1237802734]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Read only"
+editable = false
+
+[node name="Password" type="LineEdit" parent="Screen/Margin/Gallery/Columns/Editors/Text/Inset/Body/Fields" unique_id=1374049796]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "password"
+secret = true
+
+[node name="Editors" type="VSplitContainer" parent="Screen/Margin/Gallery/Columns/Editors/Text/Inset/Body" unique_id=1332076760]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/autohide = 0
+
+[node name="Notes" type="TextEdit" parent="Screen/Margin/Gallery/Columns/Editors/Text/Inset/Body/Editors" unique_id=359086609]
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+size_flags_vertical = 3
+text = "A multiline text editor.
+Select text to see the highlight."
+wrap_mode = 1
+
+[node name="Code" type="CodeEdit" parent="Screen/Margin/Gallery/Columns/Editors/Text/Inset/Body/Editors" unique_id=1862521324]
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+size_flags_vertical = 3
+text = "func _ready() -> void:
+    print(\"Hello, Godot!\")"
+line_folding = true
+gutters_draw_line_numbers = true
+gutters_draw_fold_gutter = true
+
+[node name="Collections" type="PanelContainer" parent="Screen/Margin/Gallery/Columns/Editors" unique_id=1210081985]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Inset" type="MarginContainer" parent="Screen/Margin/Gallery/Columns/Editors/Collections" unique_id=890449798]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 12
+
+[node name="Body" type="VBoxContainer" parent="Screen/Margin/Gallery/Columns/Editors/Collections/Inset" unique_id=1847645871]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Header" type="HBoxContainer" parent="Screen/Margin/Gallery/Columns/Editors/Collections/Inset/Body" unique_id=301007207]
+custom_minimum_size = Vector2(0, 31)
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Title" type="Label" parent="Screen/Margin/Gallery/Columns/Editors/Collections/Inset/Body/Header" unique_id=1080573891]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 19
+text = "Lists & trees"
+
+[node name="Selection" type="TabBar" parent="Screen/Margin/Gallery/Columns/Editors/Collections/Inset/Body/Header" unique_id=1951874108]
+layout_mode = 2
+tooltip_text = "Item list selection mode"
+current_tab = 0
+clip_tabs = false
+tab_count = 3
+tab_0/title = "Single"
+tab_1/title = "Multi"
+tab_2/title = "Disabled"
+tab_2/disabled = true
+
+[node name="Views" type="HSplitContainer" parent="Screen/Margin/Gallery/Columns/Editors/Collections/Inset/Body" unique_id=1902474133]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/autohide = 0
+
+[node name="Library" type="TabContainer" parent="Screen/Margin/Gallery/Columns/Editors/Collections/Inset/Body/Views" unique_id=264195627]
+custom_minimum_size = Vector2(132, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.78
+current_tab = 0
+
+[node name="List" type="ItemList" parent="Screen/Margin/Gallery/Columns/Editors/Collections/Inset/Body/Views/Library" unique_id=1715880570]
+layout_mode = 2
+item_count = 6
+item_0/text = "Pencil"
+item_1/text = "Marker"
+item_2/text = "Brush"
+item_3/text = "Eraser"
+item_4/text = "Fill"
+item_5/text = "Spray"
+item_5/disabled = true
+metadata/_tab_index = 0
+
+[node name="Grid" type="ItemList" parent="Screen/Margin/Gallery/Columns/Editors/Collections/Inset/Body/Views/Library" unique_id=391936111]
+visible = false
+layout_mode = 2
+item_count = 8
+max_columns = 2
+same_column_width = true
+item_0/text = "A1"
+item_1/text = "B1"
+item_2/text = "A2"
+item_3/text = "B2"
+item_4/text = "A3"
+item_5/text = "B3"
+item_6/text = "A4"
+item_7/text = "B4"
+metadata/_tab_index = 1
+
+[node name="Hierarchy" type="FoldableContainer" parent="Screen/Margin/Gallery/Columns/Editors/Collections/Inset/Body/Views" unique_id=1441699234]
+custom_minimum_size = Vector2(196, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.22
+title = "Layers"
+
+[node name="Layers" type="Tree" parent="Screen/Margin/Gallery/Columns/Editors/Collections/Inset/Body/Views/Hierarchy" unique_id=99643454]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/item_margin = 12
+columns = 3
+column_titles_visible = true
+hide_root = true
+
+[node name="Visuals" type="VBoxContainer" parent="Screen/Margin/Gallery/Columns" unique_id=597880052]
+custom_minimum_size = Vector2(330, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.02
+theme_override_constants/separation = 14
+
+[node name="Color" type="PanelContainer" parent="Screen/Margin/Gallery/Columns/Visuals" unique_id=1391238068]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Inset" type="MarginContainer" parent="Screen/Margin/Gallery/Columns/Visuals/Color" unique_id=994395567]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 12
+
+[node name="Body" type="VBoxContainer" parent="Screen/Margin/Gallery/Columns/Visuals/Color/Inset" unique_id=1490845235]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Header" type="HBoxContainer" parent="Screen/Margin/Gallery/Columns/Visuals/Color/Inset/Body" unique_id=1273768636]
+custom_minimum_size = Vector2(0, 31)
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Title" type="Label" parent="Screen/Margin/Gallery/Columns/Visuals/Color/Inset/Body/Header" unique_id=1003085092]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 19
+text = "Color picker"
+
+[node name="Swatch" type="ColorPickerButton" parent="Screen/Margin/Gallery/Columns/Visuals/Color/Inset/Body/Header" unique_id=1303744043]
+custom_minimum_size = Vector2(92, 0)
+layout_mode = 2
+tooltip_text = "Open the full color picker"
+color = Color(0.2784314, 0.54901963, 0.7490196, 1)
+
+[node name="Picker" type="ColorPicker" parent="Screen/Margin/Gallery/Columns/Visuals/Color/Inset/Body" unique_id=2098890786]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/sv_width = 180
+theme_override_constants/sv_height = 100
+color = Color(0.2784314, 0.54901963, 0.7490196, 1)
+sampler_visible = false
+color_modes_visible = false
+sliders_visible = false
+
+[node name="Graph" type="PanelContainer" parent="Screen/Margin/Gallery/Columns/Visuals" unique_id=82570574]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Inset" type="MarginContainer" parent="Screen/Margin/Gallery/Columns/Visuals/Graph" unique_id=861368044]
+layout_mode = 2
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 12
+
+[node name="Body" type="VBoxContainer" parent="Screen/Margin/Gallery/Columns/Visuals/Graph/Inset" unique_id=8690461]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Header" type="HBoxContainer" parent="Screen/Margin/Gallery/Columns/Visuals/Graph/Inset/Body" unique_id=232561085]
+custom_minimum_size = Vector2(0, 31)
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Title" type="Label" parent="Screen/Margin/Gallery/Columns/Visuals/Graph/Inset/Body/Header" unique_id=28714919]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 19
+text = "Node graph"
+
+[node name="Canvas" type="GraphEdit" parent="Screen/Margin/Gallery/Columns/Visuals/Graph/Inset/Body" unique_id=1956291411]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+size_flags_vertical = 3
+connections = Array[Dictionary]([{
+"from_node": &"Source",
+"from_port": 0,
+"keep_alive": false,
+"to_node": &"Output",
+"to_port": 0
+}])
+minimap_size = Vector2(78, 50)
+
+[node name="Group" type="GraphFrame" parent="Screen/Margin/Gallery/Columns/Visuals/Graph/Inset/Body/Canvas" unique_id=2138520486]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 51.0
+offset_right = 142.0
+offset_bottom = 192.0
+mouse_filter = 1
+position_offset = Vector2(12, 51)
+title = "Palette"
+autoshrink_enabled = false
+autoshrink_margin = 12
+
+[node name="Source" type="GraphNode" parent="Screen/Margin/Gallery/Columns/Visuals/Graph/Inset/Body/Canvas" unique_id=499153274]
+layout_mode = 0
+offset_left = 25.0
+offset_top = 90.0
+offset_right = 129.0
+offset_bottom = 176.0
+mouse_filter = 1
+position_offset = Vector2(25, 90)
+title = "Color"
+slot/0/left_enabled = false
+slot/0/left_type = 0
+slot/0/left_color = Color(1, 1, 1, 1)
+slot/0/left_icon = null
+slot/0/right_enabled = true
+slot/0/right_type = 0
+slot/0/right_color = Color(0.2784314, 0.54901963, 0.7490196, 1)
+slot/0/right_icon = null
+slot/0/draw_stylebox = true
+
+[node name="Preview" type="ColorRect" parent="Screen/Margin/Gallery/Columns/Visuals/Graph/Inset/Body/Canvas/Source" unique_id=1023123872]
+custom_minimum_size = Vector2(58, 23)
+layout_mode = 2
+color = Color(0.2784314, 0.54901963, 0.7490196, 1)
+
+[node name="Output" type="GraphNode" parent="Screen/Margin/Gallery/Columns/Visuals/Graph/Inset/Body/Canvas" unique_id=1141272880]
+layout_mode = 0
+offset_left = 190.0
+offset_top = 54.0
+offset_right = 290.0
+offset_bottom = 140.0
+mouse_filter = 1
+position_offset = Vector2(190, 54)
+title = "Output"
+slot/0/left_enabled = true
+slot/0/left_type = 0
+slot/0/left_color = Color(0.2784314, 0.54901963, 0.7490196, 1)
+slot/0/left_icon = null
+slot/0/right_enabled = false
+slot/0/right_type = 0
+slot/0/right_color = Color(1, 1, 1, 1)
+slot/0/right_icon = null
+slot/0/draw_stylebox = true
+
+[node name="Input" type="Label" parent="Screen/Margin/Gallery/Columns/Visuals/Graph/Inset/Body/Canvas/Output" unique_id=472211736]
+layout_mode = 2
+text = "Tint"
+
+[node name="Open" type="FileDialog" parent="." unique_id=1690343044]
+transparent_bg = true
+title = "Open file"
+size = Vector2i(720, 480)
+file_mode = 0
+
+[node name="Alert" type="AcceptDialog" parent="." unique_id=505052899]
+transparent_bg = true
+title = "Alert"
+dialog_text = "This is an example alert."
+
+[node name="Confirm" type="ConfirmationDialog" parent="." unique_id=1645280092]
+transparent_bg = true
+title = "Confirm"
+dialog_text = "Close this confirmation dialog?"
+
+[node name="Popup" type="PopupPanel" parent="." unique_id=1185059827]
+size = Vector2i(252, 124)
+
+[node name="Inset" type="MarginContainer" parent="Popup" unique_id=401976531]
+custom_minimum_size = Vector2(224, 0)
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 248.0
+offset_bottom = 120.0
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 10
+
+[node name="Options" type="VBoxContainer" parent="Popup/Inset" unique_id=1227955804]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="Title" type="Label" parent="Popup/Inset/Options" unique_id=364871797]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "Graph toolbar"
+
+[node name="Grid" type="CheckBox" parent="Popup/Inset/Options" unique_id=1654646098]
+layout_mode = 2
+button_pressed = true
+text = "Grid controls"
+
+[node name="Zoom" type="CheckBox" parent="Popup/Inset/Options" unique_id=1536782574]
+layout_mode = 2
+button_pressed = true
+text = "Zoom controls"
+
+[node name="Preview" type="Window" parent="." unique_id=1001440261]
+transparent_bg = true
+title = "Split view"
+size = Vector2i(420, 196)
+visible = false
+min_size = Vector2i(320, 160)
+
+[node name="WindowPanel" type="PanelContainer" parent="Preview" unique_id=2049023992]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Inset" type="MarginContainer" parent="Preview/WindowPanel" unique_id=1430702098]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="Content" type="VBoxContainer" parent="Preview/WindowPanel/Inset" unique_id=1205107330]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Split" type="SplitContainer" parent="Preview/WindowPanel/Inset/Content" unique_id=1071818197]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/autohide = 0
+
+[node name="Editable" type="TextEdit" parent="Preview/WindowPanel/Inset/Content/Split" unique_id=1695218288]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Editable text"
+wrap_mode = 1
+
+[node name="Locked" type="TextEdit" parent="Preview/WindowPanel/Inset/Content/Split" unique_id=390346569]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Read-only text"
+editable = false
+wrap_mode = 1
+
+[node name="Close" type="Button" parent="Preview/WindowPanel/Inset/Content" unique_id=2139724346]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Close"
+
+[connection signal="id_pressed" from="Screen/Margin/Gallery/Toolbar/Menus/File" to="Open" method="popup_centered" unbinds=1]
+[connection signal="id_pressed" from="Screen/Margin/Gallery/Toolbar/Menus/Window" to="Preview" method="popup_centered" unbinds=1]
+[connection signal="pressed" from="Screen/Margin/Gallery/Toolbar/Dialogs/Alert" to="Alert" method="popup_centered"]
+[connection signal="pressed" from="Screen/Margin/Gallery/Toolbar/Dialogs/Confirm" to="Confirm" method="popup_centered"]
+[connection signal="pressed" from="Screen/Margin/Gallery/Toolbar/Dialogs/Popup" to="Popup" method="popup_centered"]
+[connection signal="item_selected" from="Screen/Margin/Gallery/Toolbar/Themes" to="." method="_update_theme" unbinds=1]
+[connection signal="toggled" from="Screen/Margin/Gallery/Toolbar/Dark" to="." method="_update_theme" unbinds=1]
+[connection signal="pressed" from="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body/Actions/Button" to="Alert" method="popup_centered"]
+[connection signal="pressed" from="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body/Actions/Flat" to="Confirm" method="popup_centered"]
+[connection signal="pressed" from="Screen/Margin/Gallery/Columns/Controls/Buttons/Inset/Body/Links/OpenFile" to="Open" method="popup_centered"]
+[connection signal="value_changed" from="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body/Header/Amount" to="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body/Tracks/Horizontal/Level" method="set_value"]
+[connection signal="value_changed" from="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body/Tracks/Horizontal/Level" to="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body/Header/Amount" method="set_value_no_signal"]
+[connection signal="value_changed" from="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body/Tracks/Horizontal/Level" to="Screen/Margin/Gallery/Columns/Controls/Ranges/Inset/Body/Tracks/Horizontal/Progress" method="set_value"]
+[connection signal="tab_changed" from="Screen/Margin/Gallery/Columns/Editors/Collections/Inset/Body/Header/Selection" to="Screen/Margin/Gallery/Columns/Editors/Collections/Inset/Body/Views/Library/List" method="set_select_mode"]
+[connection signal="tab_changed" from="Screen/Margin/Gallery/Columns/Editors/Collections/Inset/Body/Header/Selection" to="Screen/Margin/Gallery/Columns/Editors/Collections/Inset/Body/Views/Library/Grid" method="set_select_mode"]
+[connection signal="ready" from="Screen/Margin/Gallery/Columns/Editors/Collections/Inset/Body/Views/Library/List" to="Screen/Margin/Gallery/Columns/Editors/Collections/Inset/Body/Views/Library/List" method="select" binds= [1]]
+[connection signal="color_changed" from="Screen/Margin/Gallery/Columns/Visuals/Color/Inset/Body/Header/Swatch" to="Screen/Margin/Gallery/Columns/Visuals/Color/Inset/Body/Picker" method="set_pick_color"]
+[connection signal="color_changed" from="Screen/Margin/Gallery/Columns/Visuals/Color/Inset/Body/Header/Swatch" to="Screen/Margin/Gallery/Columns/Visuals/Graph/Inset/Body/Canvas/Source/Preview" method="set_color"]
+[connection signal="color_changed" from="Screen/Margin/Gallery/Columns/Visuals/Color/Inset/Body/Picker" to="Screen/Margin/Gallery/Columns/Visuals/Color/Inset/Body/Header/Swatch" method="set_pick_color"]
+[connection signal="color_changed" from="Screen/Margin/Gallery/Columns/Visuals/Color/Inset/Body/Picker" to="Screen/Margin/Gallery/Columns/Visuals/Graph/Inset/Body/Canvas/Source/Preview" method="set_color"]
+[connection signal="ready" from="Screen/Margin/Gallery/Columns/Visuals/Graph/Inset/Body/Canvas" to="Screen/Margin/Gallery/Columns/Visuals/Graph/Inset/Body/Canvas" method="attach_graph_element_to_frame" binds= [&"Source", &"Group"]]
+[connection signal="toggled" from="Popup/Inset/Options/Grid" to="Screen/Margin/Gallery/Columns/Visuals/Graph/Inset/Body/Canvas" method="set_show_grid_buttons"]
+[connection signal="toggled" from="Popup/Inset/Options/Zoom" to="Screen/Margin/Gallery/Columns/Visuals/Graph/Inset/Body/Canvas" method="set_show_zoom_buttons"]
+[connection signal="close_requested" from="Preview" to="Preview" method="hide"]
+[connection signal="pressed" from="Preview/WindowPanel/Inset/Content/Close" to="Preview" method="hide"]
