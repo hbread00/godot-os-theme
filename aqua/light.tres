@@ -1340,11 +1340,27 @@ expand_margin_bottom = 4.0
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_watj8"]
 
 [sub_resource type="DPITexture" id="DPITexture_k7dlh"]
-_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"8\"><path fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" d=\"m12 2-4 3.5L4 2\"/></svg>
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"8\"><path fill=\"none\" stroke=\"#66666c\" stroke-width=\"2\" d=\"m12 2-4 3.5L4 2\"/></svg>
+"
+
+[sub_resource type="DPITexture" id="DPITexture_aqua_SpinBox_down_disabled"]
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"8\"><path fill=\"none\" stroke=\"#939397\" stroke-width=\"2\" d=\"m12 2-4 3.5L4 2\"/></svg>
+"
+
+[sub_resource type="DPITexture" id="DPITexture_aqua_SpinBox_down_hover"]
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"8\"><path fill=\"none\" stroke=\"#202024\" stroke-width=\"2\" d=\"m12 2-4 3.5L4 2\"/></svg>
 "
 
 [sub_resource type="DPITexture" id="DPITexture_34g7i"]
-_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"8\"><path fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" d=\"m4 6 4-3.5L12 6\"/></svg>
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"8\"><path fill=\"none\" stroke=\"#66666c\" stroke-width=\"2\" d=\"m4 6 4-3.5L12 6\"/></svg>
+"
+
+[sub_resource type="DPITexture" id="DPITexture_aqua_SpinBox_up_disabled"]
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"8\"><path fill=\"none\" stroke=\"#939397\" stroke-width=\"2\" d=\"m4 6 4-3.5L12 6\"/></svg>
+"
+
+[sub_resource type="DPITexture" id="DPITexture_aqua_SpinBox_up_hover"]
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"8\"><path fill=\"none\" stroke=\"#202024\" stroke-width=\"2\" d=\"m4 6 4-3.5L12 6\"/></svg>
 "
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3t01y"]
@@ -2112,13 +2128,13 @@ SpinBox/colors/up_hover_icon_modulate = Color(0.12549, 0.12549, 0.141176, 1)
 SpinBox/colors/up_icon_modulate = Color(0.4, 0.4, 0.423529, 1)
 SpinBox/colors/up_pressed_icon_modulate = Color(0.12549, 0.12549, 0.141176, 1)
 SpinBox/icons/down = SubResource("DPITexture_k7dlh")
-SpinBox/icons/down_disabled = SubResource("DPITexture_k7dlh")
-SpinBox/icons/down_hover = SubResource("DPITexture_k7dlh")
-SpinBox/icons/down_pressed = SubResource("DPITexture_k7dlh")
+SpinBox/icons/down_disabled = SubResource("DPITexture_aqua_SpinBox_down_disabled")
+SpinBox/icons/down_hover = SubResource("DPITexture_aqua_SpinBox_down_hover")
+SpinBox/icons/down_pressed = SubResource("DPITexture_aqua_SpinBox_down_hover")
 SpinBox/icons/up = SubResource("DPITexture_34g7i")
-SpinBox/icons/up_disabled = SubResource("DPITexture_34g7i")
-SpinBox/icons/up_hover = SubResource("DPITexture_34g7i")
-SpinBox/icons/up_pressed = SubResource("DPITexture_34g7i")
+SpinBox/icons/up_disabled = SubResource("DPITexture_aqua_SpinBox_up_disabled")
+SpinBox/icons/up_hover = SubResource("DPITexture_aqua_SpinBox_up_hover")
+SpinBox/icons/up_pressed = SubResource("DPITexture_aqua_SpinBox_up_hover")
 SpinBox/icons/updown = SubResource("ImageTexture_l56lp")
 SpinBox/styles/down_background = SubResource("StyleBoxEmpty_3t01y")
 SpinBox/styles/down_background_disabled = SubResource("StyleBoxEmpty_swx4d")
