@@ -976,7 +976,7 @@ item_6/disabled = true
 [node name="VBoxContainer24" type="VBoxContainer" parent="PopupPanel" unique_id=1947275661]
 offset_left = 4.0
 offset_top = 4.0
-offset_right = 161.0
+offset_right = 96.0
 offset_bottom = 96.0
 
 [node name="Label33" type="Label" parent="PopupPanel/VBoxContainer24" unique_id=1452116220]
