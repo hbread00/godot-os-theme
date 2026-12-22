@@ -6,7 +6,7 @@ Godot UI 主题，灵感源自流行的操作系统设计风格，并与 Godot �
 
 ## Metro
 
-Windows 10 Classic Style
+Classic Windows 10 Style
 
 经典 Windows 10 风格
 
