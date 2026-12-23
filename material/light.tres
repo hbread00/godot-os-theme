@@ -230,13 +230,6 @@ _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"12\" height=\"12\">
 _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"14\" height=\"8\"><g opacity=\"0.75\"><circle cx=\"3\" cy=\"4\" r=\"1.2\" fill=\"#49454f\"/><circle cx=\"7\" cy=\"4\" r=\"1.2\" fill=\"#49454f\"/><circle cx=\"11\" cy=\"4\" r=\"1.2\" fill=\"#49454f\"/></g></svg>
 "
 
-[sub_resource type="DPITexture" id="DPITexture_galop"]
-_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"8\" height=\"8\"><g opacity=\"0.48\"><rect x=\"3\" y=\"3\" width=\"2\" height=\"2\" rx=\"0.8\" fill=\"#49454f\"/></g></svg>
-"
-
-[sub_resource type="DPITexture" id="DPITexture_348b5"]
-_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"8\" height=\"8\"><g opacity=\"0.48\"><path d=\"M0 3h3V1l3 3-3 3V5H0zM7 1h1v6H7z\" fill=\"#49454f\"/></g></svg>"
-
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0f1uj"]
 content_margin_left = 0.0
 content_margin_top = 0.0
@@ -252,42 +245,6 @@ corner_radius_top_left = 6
 corner_radius_top_right = 6
 corner_radius_bottom_right = 6
 corner_radius_bottom_left = 6
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m3_CodeEdit_focus"]
-content_margin_left = 4.0
-content_margin_top = 4.0
-content_margin_right = 4.0
-content_margin_bottom = 4.0
-bg_color = Color(0.113725, 0.105882, 0.12549, 0)
-draw_center = false
-border_width_bottom = 2
-border_color = Color(0.403922, 0.313725, 0.643137, 1)
-expand_margin_left = 2.0
-expand_margin_top = 2.0
-expand_margin_right = 2.0
-expand_margin_bottom = 2.0
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3t01y"]
-content_margin_left = 4.0
-content_margin_top = 4.0
-content_margin_right = 4.0
-content_margin_bottom = 4.0
-bg_color = Color(0.901961, 0.878431, 0.913725, 1)
-border_width_bottom = 1
-border_color = Color(0.286275, 0.270588, 0.309804, 1)
-corner_radius_top_left = 4
-corner_radius_top_right = 4
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_swx4d"]
-content_margin_left = 4.0
-content_margin_top = 4.0
-content_margin_right = 4.0
-content_margin_bottom = 4.0
-bg_color = Color(0.92549, 0.901961, 0.941176, 1)
-border_width_bottom = 1
-border_color = Color(0.47451, 0.454902, 0.494118, 1)
-corner_radius_top_left = 4
-corner_radius_top_right = 4
 
 [sub_resource type="DPITexture" id="DPITexture_051hp"]
 _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 -960 960 960\"><g fill=\"#49454f\" opacity=\"1\"><path d=\"M440-440H240q-17 0-28.5-11.5T200-480q0-17 11.5-28.5T240-520h200v-200q0-17 11.5-28.5T480-760q17 0 28.5 11.5T520-720v200h200q17 0 28.5 11.5T760-480q0 17-11.5 28.5T720-440H520v200q0 17-11.5 28.5T480-200q-17 0-28.5-11.5T440-240v-200Z\"/></g></svg>"
@@ -766,8 +723,6 @@ content_margin_top = 4.0
 content_margin_right = 4.0
 content_margin_bottom = 4.0
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2dh3p"]
-
 [sub_resource type="DPITexture" id="DPITexture_a07n1"]
 _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"10\" height=\"10\"><circle cx=\"5\" cy=\"5\" r=\"4\" fill=\"#fff\"/><circle cx=\"5\" cy=\"5\" r=\"3\" fill=\"#b2b2b2\" fill-opacity=\".65\"/></svg>
 "
@@ -985,12 +940,6 @@ _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"8\" height=\"48\"><
 _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"30\" height=\"60\"><rect width=\"27\" height=\"57\" x=\"1.5\" y=\"1.5\" fill=\"#fff\" fill-opacity=\".6\" stroke=\"#fff\" stroke-width=\"1\" rx=\"6.5\"/></svg>
 "
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jsamo"]
-content_margin_left = 0.0
-content_margin_top = 0.0
-content_margin_right = 0.0
-content_margin_bottom = 0.0
-
 [sub_resource type="DPITexture" id="DPITexture_ddsil"]
 _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"60 -900 840 840\"><g fill=\"#49454f\" opacity=\"1\"><path d=\"M480-424 284-228q-11 11-28 11t-28-11q-11-11-11-28t11-28l196-196-196-196q-11-11-11-28t11-28q11-11 28-11t28 11l196 196 196-196q11-11 28-11t28 11q11 11 11 28t-11 28L536-480l196 196q11 11 11 28t-11 28q-11 11-28 11t-28-11L480-424Z\"/></g></svg>"
 
@@ -1106,6 +1055,42 @@ corner_radius_bottom_left = 12
 
 [sub_resource type="DPITexture" id="DPITexture_p36c7"]
 _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"22.857143 -937.142857 914.285714 914.285714\"><g fill=\"#ffffff\" opacity=\"1\"><path d=\"m480-424 116 116q11 11 28 11t28-11q11-11 11-28t-11-28L536-480l116-116q11-11 11-28t-11-28q-11-11-28-11t-28 11L480-536 364-652q-11-11-28-11t-28 11q-11 11-11 28t11 28l116 116-116 116q-11 11-11 28t11 28q11 11 28 11t28-11l116-116Zm0 344q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q134 0 227-93t93-227q0-134-93-227t-227-93q-134 0-227 93t-93 227q0 134 93 227t227 93Zm0-320Z\"/></g></svg>"
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m3_CodeEdit_focus"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.113725, 0.105882, 0.12549, 0)
+draw_center = false
+border_width_bottom = 2
+border_color = Color(0.403922, 0.313725, 0.643137, 1)
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_right = 2.0
+expand_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3t01y"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.901961, 0.878431, 0.913725, 1)
+border_width_bottom = 1
+border_color = Color(0.286275, 0.270588, 0.309804, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_swx4d"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.92549, 0.901961, 0.941176, 1)
+border_width_bottom = 1
+border_color = Color(0.47451, 0.454902, 0.494118, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_m3_MenuBar_disabled"]
 content_margin_left = 4.0
@@ -1289,13 +1274,6 @@ corner_radius_top_left = 8
 corner_radius_top_right = 8
 corner_radius_bottom_right = 8
 corner_radius_bottom_left = 8
-
-[sub_resource type="StyleBoxLine" id="StyleBoxLine_a07n1"]
-content_margin_left = 4.0
-content_margin_top = 0.0
-content_margin_right = 4.0
-content_margin_bottom = 0.0
-color = Color(0.792157, 0.768627, 0.815686, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_617qf"]
 content_margin_left = 4.0
@@ -1569,6 +1547,13 @@ content_margin_top = 0.0
 content_margin_right = 0.0
 content_margin_bottom = 0.0
 
+[sub_resource type="DPITexture" id="DPITexture_galop"]
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"8\" height=\"8\"><g opacity=\"0.48\"><rect x=\"3\" y=\"3\" width=\"2\" height=\"2\" rx=\"0.8\" fill=\"#49454f\"/></g></svg>
+"
+
+[sub_resource type="DPITexture" id="DPITexture_348b5"]
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"8\" height=\"8\"><g opacity=\"0.48\"><path d=\"M0 3h3V1l3 3-3 3V5H0zM7 1h1v6H7z\" fill=\"#49454f\"/></g></svg>"
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l56lp"]
 content_margin_left = 8.0
 content_margin_top = 2.0
@@ -1758,12 +1743,6 @@ _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\">
 _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"8\" height=\"4\"><path fill=\"#6750a4\" fill-opacity=\".25\" d=\"M0 3V1h16v2z\"/></svg>
 "
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_lkok3"]
-content_margin_left = 0.0
-content_margin_top = 0.0
-content_margin_right = 0.0
-content_margin_bottom = 0.0
-
 [sub_resource type="DPITexture" id="DPITexture_uuusa"]
 _source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"60 -900 840 840\"><g fill=\"#6750a4\" opacity=\"1\"><path d=\"M480-424 284-228q-11 11-28 11t-28-11q-11-11-11-28t11-28l196-196-196-196q-11-11-11-28t11-28q11-11 28-11t28 11l196 196 196-196q11-11 28-11t28 11q11 11 11 28t-11 28L536-480l196 196q11 11 11 28t-11 28q-11 11-28 11t-28-11L480-424Z\"/></g></svg>"
 
@@ -1825,12 +1804,9 @@ Button/styles/normal = SubResource("StyleBoxFlat_m3_normal")
 Button/styles/pressed = SubResource("StyleBoxFlat_m3_pressed")
 CheckBox/colors/checkbox_checked_color = Color(1, 1, 1, 1)
 CheckBox/colors/checkbox_unchecked_color = Color(1, 1, 1, 1)
-CheckBox/colors/font_color = Color(0.113725, 0.105882, 0.12549, 1)
-CheckBox/colors/font_disabled_color = Color(0.113725, 0.105882, 0.12549, 0.38)
 CheckBox/colors/font_focus_color = Color(0.403922, 0.313725, 0.643137, 1)
 CheckBox/colors/font_hover_color = Color(0.403922, 0.313725, 0.643137, 1)
 CheckBox/colors/font_hover_pressed_color = Color(0.403922, 0.313725, 0.643137, 1)
-CheckBox/colors/font_outline_color = Color(0, 0, 0, 1)
 CheckBox/colors/font_pressed_color = Color(0.403922, 0.313725, 0.643137, 1)
 CheckBox/icons/checked = SubResource("DPITexture_ndgct")
 CheckBox/icons/checked_disabled = SubResource("DPITexture_xl55t")
@@ -1848,12 +1824,9 @@ CheckBox/styles/normal = SubResource("StyleBoxEmpty_ddsil")
 CheckBox/styles/pressed = SubResource("StyleBoxEmpty_ddsil")
 CheckButton/colors/button_checked_color = Color(1, 1, 1, 1)
 CheckButton/colors/button_unchecked_color = Color(1, 1, 1, 1)
-CheckButton/colors/font_color = Color(0.113725, 0.105882, 0.12549, 1)
-CheckButton/colors/font_disabled_color = Color(0.113725, 0.105882, 0.12549, 0.38)
 CheckButton/colors/font_focus_color = Color(0.403922, 0.313725, 0.643137, 1)
 CheckButton/colors/font_hover_color = Color(0.403922, 0.313725, 0.643137, 1)
 CheckButton/colors/font_hover_pressed_color = Color(0.403922, 0.313725, 0.643137, 1)
-CheckButton/colors/font_outline_color = Color(0, 0, 0, 1)
 CheckButton/colors/font_pressed_color = Color(0.403922, 0.313725, 0.643137, 1)
 CheckButton/icons/checked = SubResource("DPITexture_0f1uj")
 CheckButton/icons/checked_disabled = SubResource("DPITexture_vr6s2")
@@ -1869,32 +1842,19 @@ CheckButton/styles/hover = SubResource("StyleBoxFlat_m3_CheckButton_hover")
 CheckButton/styles/hover_pressed = SubResource("StyleBoxFlat_m3_CheckButton_hover_pressed")
 CheckButton/styles/normal = SubResource("StyleBoxEmpty_qiacm")
 CheckButton/styles/pressed = SubResource("StyleBoxEmpty_qiacm")
-CodeEdit/colors/background_color = Color(0, 0, 0, 0)
 CodeEdit/colors/bookmark_color = Color(0.403922, 0.313725, 0.643137, 1)
 CodeEdit/colors/brace_mismatch_color = Color(0.701961, 0.14902, 0.117647, 1)
 CodeEdit/colors/breakpoint_color = Color(0.701961, 0.14902, 0.117647, 1)
-CodeEdit/colors/caret_background_color = Color(0.996078, 0.968627, 1, 1)
-CodeEdit/colors/caret_color = Color(0.403922, 0.313725, 0.643137, 1)
 CodeEdit/colors/code_folding_color = Color(0.286275, 0.270588, 0.309804, 1)
 CodeEdit/colors/completion_background_color = Color(0.92549, 0.901961, 0.941176, 1)
 CodeEdit/colors/completion_existing_color = Color(0.113725, 0.105882, 0.12549, 0.12)
 CodeEdit/colors/completion_scroll_color = Color(0.47451, 0.454902, 0.494118, 1)
 CodeEdit/colors/completion_scroll_hovered_color = Color(0.403922, 0.313725, 0.643137, 1)
 CodeEdit/colors/completion_selected_color = Color(0.909804, 0.870588, 0.972549, 1)
-CodeEdit/colors/current_line_color = Color(0.403922, 0.313725, 0.643137, 0.08)
 CodeEdit/colors/executing_line_color = Color(0.490196, 0.321569, 0.376471, 1)
 CodeEdit/colors/folded_code_region_color = Color(0.403922, 0.313725, 0.643137, 0.15)
-CodeEdit/colors/font_color = Color(0.113725, 0.105882, 0.12549, 1)
-CodeEdit/colors/font_outline_color = Color(0, 0, 0, 1)
-CodeEdit/colors/font_placeholder_color = Color(0.286275, 0.270588, 0.309804, 1)
-CodeEdit/colors/font_readonly_color = Color(0.286275, 0.270588, 0.309804, 1)
-CodeEdit/colors/font_selected_color = Color(0.113725, 0.105882, 0.12549, 1)
 CodeEdit/colors/line_length_guideline_color = Color(0.286275, 0.270588, 0.309804, 0.3)
 CodeEdit/colors/line_number_color = Color(0.286275, 0.270588, 0.309804, 1)
-CodeEdit/colors/search_result_border_color = Color(0.490196, 0.321569, 0.376471, 1)
-CodeEdit/colors/search_result_color = Color(1, 0.847059, 0.894118, 1)
-CodeEdit/colors/selection_color = Color(0.917647, 0.866667, 1, 1)
-CodeEdit/colors/word_highlighted_color = Color(0.403922, 0.313725, 0.643137, 0.16)
 CodeEdit/icons/bookmark = SubResource("DPITexture_tnmh0")
 CodeEdit/icons/breakpoint = SubResource("DPITexture_xasob")
 CodeEdit/icons/can_fold = SubResource("DPITexture_0p1i4")
@@ -1904,12 +1864,7 @@ CodeEdit/icons/executing_line = SubResource("DPITexture_g8c2g")
 CodeEdit/icons/folded = SubResource("DPITexture_m3_CodeEdit_folded")
 CodeEdit/icons/folded_code_region = SubResource("DPITexture_tno7q")
 CodeEdit/icons/folded_eol_icon = SubResource("DPITexture_0e0xs")
-CodeEdit/icons/space = SubResource("DPITexture_galop")
-CodeEdit/icons/tab = SubResource("DPITexture_348b5")
 CodeEdit/styles/completion = SubResource("StyleBoxFlat_0f1uj")
-CodeEdit/styles/focus = SubResource("StyleBoxFlat_m3_CodeEdit_focus")
-CodeEdit/styles/normal = SubResource("StyleBoxFlat_3t01y")
-CodeEdit/styles/read_only = SubResource("StyleBoxFlat_swx4d")
 ColorPicker/colors/focused_not_editing_cursor_color = Color(0.403922, 0.313725, 0.643137, 1)
 ColorPicker/icons/add_preset = SubResource("DPITexture_051hp")
 ColorPicker/icons/bar_arrow = SubResource("DPITexture_1q6sx")
@@ -1931,12 +1886,6 @@ ColorPicker/icons/shape_rect_wheel = SubResource("DPITexture_g14qn")
 ColorPicker/styles/picker_focus_circle = SubResource("StyleBoxFlat_awg3l")
 ColorPicker/styles/picker_focus_rectangle = SubResource("StyleBoxFlat_xl55t")
 ColorPicker/styles/sample_focus = SubResource("StyleBoxFlat_xl55t")
-ColorPickerButton/colors/font_color = Color(0.113725, 0.105882, 0.12549, 1)
-ColorPickerButton/colors/font_disabled_color = Color(0.113725, 0.105882, 0.12549, 0.38)
-ColorPickerButton/colors/font_focus_color = Color(0.113725, 0.105882, 0.12549, 1)
-ColorPickerButton/colors/font_hover_color = Color(0.113725, 0.105882, 0.12549, 1)
-ColorPickerButton/colors/font_outline_color = Color(0, 0, 0, 1)
-ColorPickerButton/colors/font_pressed_color = Color(0.113725, 0.105882, 0.12549, 1)
 ColorPickerButton/icons/bg = SubResource("DPITexture_80hm0")
 ColorPickerButton/styles/disabled = SubResource("StyleBoxFlat_ewyqs")
 ColorPickerButton/styles/focus = SubResource("StyleBoxFlat_xl55t")
@@ -1980,9 +1929,7 @@ FlatButton/styles/disabled = SubResource("StyleBoxEmpty_0p1i4")
 FlatButton/styles/hover = SubResource("StyleBoxFlat_m3_FlatButton_hover")
 FlatButton/styles/normal = SubResource("StyleBoxEmpty_0p1i4")
 FlatButton/styles/pressed = SubResource("StyleBoxFlat_1q6sx")
-FlatMenuButton/styles/disabled = SubResource("StyleBoxEmpty_0p1i4")
 FlatMenuButton/styles/hover = SubResource("StyleBoxFlat_m3_FlatButton_hover")
-FlatMenuButton/styles/normal = SubResource("StyleBoxEmpty_0p1i4")
 FlatMenuButton/styles/pressed = SubResource("StyleBoxFlat_1q6sx")
 FoldableContainer/colors/collapsed_font_color = Color(0.286275, 0.270588, 0.309804, 1)
 FoldableContainer/colors/font_color = Color(0.113725, 0.105882, 0.12549, 1)
@@ -2029,8 +1976,6 @@ GraphFrame/styles/titlebar = SubResource("StyleBoxEmpty_0qwmj")
 GraphFrame/styles/titlebar_selected = SubResource("StyleBoxEmpty_d4fs7")
 GraphFrameTitleLabel/colors/font_color = Color(0.113725, 0.105882, 0.12549, 1)
 GraphFrameTitleLabel/colors/font_outline_color = Color(1, 1, 1, 1)
-GraphFrameTitleLabel/colors/font_shadow_color = Color(0, 0, 0, 0)
-GraphFrameTitleLabel/styles/normal = SubResource("StyleBoxEmpty_2dh3p")
 GraphNode/colors/resizer_color = Color(0.286275, 0.270588, 0.309804, 1)
 GraphNode/icons/port = SubResource("DPITexture_a07n1")
 GraphNode/icons/resizer = SubResource("DPITexture_617qf")
@@ -2042,8 +1987,6 @@ GraphNode/styles/slot_selected = SubResource("StyleBoxFlat_m3_GraphNode_slot_sel
 GraphNode/styles/titlebar = SubResource("StyleBoxFlat_5flj4")
 GraphNode/styles/titlebar_selected = SubResource("StyleBoxFlat_liil1")
 GraphNodeTitleLabel/colors/font_color = Color(0.113725, 0.105882, 0.12549, 1)
-GraphNodeTitleLabel/colors/font_outline_color = Color(0, 0, 0, 1)
-GraphNodeTitleLabel/colors/font_shadow_color = Color(0, 0, 0, 0)
 GraphNodeTitleLabel/styles/normal = SubResource("StyleBoxEmpty_54vvk")
 HScrollBar/icons/decrement = SubResource("ImageTexture_l56lp")
 HScrollBar/icons/decrement_highlight = SubResource("ImageTexture_l56lp")
@@ -2066,7 +2009,6 @@ HSlider/styles/grabber_area_highlight = SubResource("StyleBoxFlat_ddsil")
 HSlider/styles/slider = SubResource("StyleBoxFlat_uuusa")
 HSplitContainer/icons/grabber = SubResource("DPITexture_nvq42")
 HSplitContainer/icons/touch_dragger = SubResource("DPITexture_3ici0")
-HSplitContainer/styles/split_bar_background = SubResource("StyleBoxEmpty_jsamo")
 Icons/icons/close = SubResource("DPITexture_ddsil")
 ItemList/colors/font_color = Color(0.113725, 0.105882, 0.12549, 1)
 ItemList/colors/font_disabled_color = Color(0.113725, 0.105882, 0.12549, 0.38)
@@ -2125,23 +2067,17 @@ MenuBar/styles/disabled = SubResource("StyleBoxEmpty_m3_MenuBar_disabled")
 MenuBar/styles/hover = SubResource("StyleBoxFlat_m3_MenuBar_hover")
 MenuBar/styles/normal = SubResource("StyleBoxEmpty_m3_MenuBar_normal")
 MenuBar/styles/pressed = SubResource("StyleBoxFlat_m3_MenuBar_pressed")
-MenuButton/colors/font_color = Color(0.113725, 0.105882, 0.12549, 1)
-MenuButton/colors/font_disabled_color = Color(0.113725, 0.105882, 0.12549, 0.38)
 MenuButton/colors/font_focus_color = Color(0.403922, 0.313725, 0.643137, 1)
 MenuButton/colors/font_hover_color = Color(0.403922, 0.313725, 0.643137, 1)
-MenuButton/colors/font_outline_color = Color(0, 0, 0, 1)
 MenuButton/colors/font_pressed_color = Color(0.403922, 0.313725, 0.643137, 1)
 MenuButton/styles/disabled = SubResource("StyleBoxEmpty_m3_MenuBar_disabled")
 MenuButton/styles/focus = SubResource("StyleBoxFlat_xl55t")
 MenuButton/styles/hover = SubResource("StyleBoxFlat_m3_MenuBar_hover")
 MenuButton/styles/normal = SubResource("StyleBoxEmpty_m3_MenuBar_normal")
 MenuButton/styles/pressed = SubResource("StyleBoxFlat_m3_MenuBar_pressed")
-OptionButton/colors/font_color = Color(0.113725, 0.105882, 0.12549, 1)
-OptionButton/colors/font_disabled_color = Color(0.113725, 0.105882, 0.12549, 0.38)
 OptionButton/colors/font_focus_color = Color(0.403922, 0.313725, 0.643137, 1)
 OptionButton/colors/font_hover_color = Color(0.403922, 0.313725, 0.643137, 1)
 OptionButton/colors/font_hover_pressed_color = Color(0.403922, 0.313725, 0.643137, 1)
-OptionButton/colors/font_outline_color = Color(0, 0, 0, 1)
 OptionButton/colors/font_pressed_color = Color(0.403922, 0.313725, 0.643137, 1)
 OptionButton/icons/arrow = SubResource("DPITexture_dtbad")
 OptionButton/styles/disabled = SubResource("StyleBoxFlat_528vk")
@@ -2177,10 +2113,10 @@ PopupMenu/icons/submenu_mirrored = SubResource("DPITexture_syiu6")
 PopupMenu/icons/unchecked = SubResource("DPITexture_ldsy0")
 PopupMenu/icons/unchecked_disabled = SubResource("DPITexture_wjpbr")
 PopupMenu/styles/hover = SubResource("StyleBoxFlat_watj8")
-PopupMenu/styles/labeled_separator_left = SubResource("StyleBoxLine_a07n1")
-PopupMenu/styles/labeled_separator_right = SubResource("StyleBoxLine_a07n1")
+PopupMenu/styles/labeled_separator_left = SubResource("StyleBoxLine_m3_horizontal")
+PopupMenu/styles/labeled_separator_right = SubResource("StyleBoxLine_m3_horizontal")
 PopupMenu/styles/panel = SubResource("StyleBoxFlat_617qf")
-PopupMenu/styles/separator = SubResource("StyleBoxLine_a07n1")
+PopupMenu/styles/separator = SubResource("StyleBoxLine_m3_horizontal")
 PopupPanel/styles/panel = SubResource("StyleBoxFlat_vut6x")
 ProgressBar/colors/font_color = Color(0.113725, 0.105882, 0.12549, 1)
 ProgressBar/colors/font_outline_color = Color(0, 0, 0, 1)
@@ -2304,8 +2240,6 @@ TextEdit/styles/focus = SubResource("StyleBoxFlat_m3_CodeEdit_focus")
 TextEdit/styles/normal = SubResource("StyleBoxFlat_3t01y")
 TextEdit/styles/read_only = SubResource("StyleBoxFlat_swx4d")
 TooltipLabel/colors/font_color = Color(0.960784, 0.937255, 0.968627, 1)
-TooltipLabel/colors/font_outline_color = Color(0, 0, 0, 1)
-TooltipLabel/colors/font_shadow_color = Color(0, 0, 0, 0)
 TooltipPanel/styles/panel = SubResource("StyleBoxFlat_l56lp")
 Tree/colors/children_hl_line_color = Color(0.403922, 0.313725, 0.643137, 1)
 Tree/colors/custom_button_font_highlight = Color(0.113725, 0.105882, 0.12549, 1)
@@ -2374,7 +2308,6 @@ VSlider/styles/grabber_area_highlight = SubResource("StyleBoxFlat_ddsil")
 VSlider/styles/slider = SubResource("StyleBoxFlat_uuusa")
 VSplitContainer/icons/grabber = SubResource("DPITexture_l56lp")
 VSplitContainer/icons/touch_dragger = SubResource("DPITexture_jsamo")
-VSplitContainer/styles/split_bar_background = SubResource("StyleBoxEmpty_lkok3")
 Window/colors/title_color = Color(0.113725, 0.105882, 0.12549, 1)
 Window/colors/title_outline_modulate = Color(0, 0, 0, 1)
 Window/icons/close = SubResource("DPITexture_ddsil")
